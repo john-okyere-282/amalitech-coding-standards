@@ -49,7 +49,7 @@ A consistent codebase is predictable. When every class follows the same structur
 
 Consider this contrast:
 
-```java
+```java nocompile
 // Developer A's style
 public class userService {
     public List getAll(){ return repo.findAll(); }
@@ -109,7 +109,7 @@ Teams often believe that cutting corners speeds up delivery. In the short term, 
 
 ### 3.5 Real Cost Estimate
 
-Research by the CAST Research Lab found that the average technical debt in enterprise software is **$3.61 per line of code**. For a 500,000-line system, that is $1.8 million in debt. The same research found that poor-quality code is responsible for **approximately 23% of IT project failures**.
+✅ *Industry claim, source not verified in this repository.* Industry reports have put the cost of technical debt in the order of a few dollars per line of code, but the figures vary widely by study. Treat any specific number as illustrative until you check the source. The AmaliTech PDF contains no such figures.
 
 ---
 
@@ -133,27 +133,75 @@ Standards also provide a foundation for automation. Static analysis tools, linte
 
 ## 5. Amalitech Engineering Expectations
 
-> ⚠️ **Pending official Amalitech source.** The content below reflects general professional expectations for software engineers. Official Amalitech-specific requirements will be documented in [Section 11](../11-official-amalitech-reference/README.md) once the official Amalitech Engineering Standards PDF is provided.
+🏢 **Official Amalitech.** This section is based on *AmaliTech Coding Standards, Java Edition* (PDF, 33 pages, 2026, "draft for sign-off", based on the 2022 standard). Each statement cites the PDF section and page.
 
-Amalitech engineers are expected to operate at a professional level from day one. This means:
+- 🏢 **§1, p.4:** Providing clients with robust, efficient and maintainable software is central to AmaliTech's work, so writing clean, understandable and maintainable code "is a skill every AmaliTech software engineer must master".
+- 🏢 **§1, p.4:** The handbook sets out rules for code that is clean, readable, reusable, easy to refactor and efficient, with few or no errors, in a uniform format.
+- 🏢 **§1, p.4:** Each project team agrees its own procedures and rules, including naming definitions for source structure, variables, classes and other elements. They must be consistent, documented in the project's technical specification, and available to every team member.
+- 🏢 **§2.1, p.5:** Code is clean if it can be understood easily by everyone on the team and can be read and enhanced by a developer other than its original author.
+- 🏢 **§2.2, p.5:** The team principles are KISS, DRY, YAGNI, composition over inheritance, favour readability, and practise consistency.
+- 🏢 **§9, p.22:** 100% statement and branch coverage, with meaningful assertions.
+- 🏢 **§12, p.28:** The SOLID principles are "strongly encouraged".
+- 🏢 **§13, p.32:** Following the standard is the collective responsibility of each project team. Everyone holds everyone else accountable. Every iteration includes peer code reviews. Project team leads act as the quality reviewer before a final pull request is merged.
+- 🏢 **§14, p.33:** "Perfect code is not always possible, but we always try to write code as cleanly as we can."
 
-- Writing code that your teammates can read and understand without explanation.
-- Naming variables, methods, and classes precisely and consistently.
-- Writing tests that verify behaviour, not just execute code paths.
-- Committing small, focused changes with clear commit messages.
-- Reviewing others' code thoughtfully and constructively.
-- Raising concerns about code quality or design decisions early, not after the problem is embedded in production.
-- Treating the codebase as a shared resource, not personal territory.
+✅ **Industry best practice (not in the PDF):**
 
-The standard is not perfection on the first attempt. It is the consistent application of good judgment, combined with willingness to learn from feedback and improve.
+- Raise concerns about code quality or design decisions early, not after the problem is embedded in production.
+- Treat the codebase as a shared resource, not personal territory.
+- Commit small, focused changes with clear commit messages.
+
+### Status of the PDF
+
+🏢 The PDF itself says (p.1 and p.3) that it is a **draft for sign-off**, and that points marked "Changed in this edition" go beyond translating the 2022 examples and need sign-off by the standard's owner. These are: §5 concurrency (p.12), §6 error handling (p.14), §9 meaningful assertions (p.22), and §11.1 Java source file rules (p.26). Check with your team lead whether the final version has changed.
 
 ---
 
+## 5b. The Official PDF at a Glance
+
+| Section | Title | Page(s) |
+|---------|-------|---------|
+| 1 | Introduction | 4 |
+| 2 | General Overview (clean code, general principles) | 5 |
+| 3 | Naming Conventions | 6–7 |
+| 4 | Functions | 8–11 |
+| 5 | Concurrency | 12–13 |
+| 6 | Error Handling | 14–16 |
+| 7 | Formatting | 17–20 |
+| 8 | Objects and Data Structures | 21 |
+| 9 | Test-Driven Development | 22–23 |
+| 10 | Commenting | 24–25 |
+| 11 | Source Code Structure | 26–27 |
+| 12 | The SOLID Principles | 28–31 |
+| 13 | Team Responsibility | 32 |
+| 14 | Conclusion | 33 |
+
+### Where each topic lives in this repository
+
+| Topic | Folder |
+|-------|--------|
+| Naming, functions, comments, formatting | [01 Clean code](../01-clean-code/README.md) |
+| SOLID | [02 SOLID principles](../02-solid-principles/README.md) |
+| KISS, DRY, YAGNI, composition, encapsulation and more | [03 Core engineering principles](../03-core-engineering-principles/README.md) |
+| Java-specific rules (imports, braces, exceptions, concurrency summary) | [04 Java coding standards](../04-java-coding-standards/README.md) |
+| Architecture (not in the PDF) | [05 Software architecture](../05-software-architecture/README.md) |
+| Testing and coverage | [06 Testing standards](../06-testing-standards/README.md) |
+
+### Label legend
+
+| Label | Meaning |
+|-------|---------|
+| 🏢 **Official Amalitech** | Stated in the PDF; section and page are cited |
+| ✅ **Industry best practice** | Widely accepted, but **not** AmaliTech policy |
+
+Companion code and notes: [java-notebook](https://github.com/john-okyere-282/java-notebook).
+
+---
 ## 6. How to Use This Repository Effectively
 
 ### As a learning tool
 
-Read each section in order (00 through 10). Do not just read — apply. After reading Section 01 on Clean Code, go into your current project and find one example of each code smell described. Rename one poorly-named variable. Refactor one method that is too long.
+Read each section in order (00 through 06). Do not just read — apply. After reading Section 01 on Clean Code, go into your current project and find one example of each code smell described. Rename one poorly-named variable. Refactor one method that is too long.
 
 ### As a daily reference
 
@@ -183,7 +231,7 @@ Configure your IDE with the team's code style settings. Enable static analysis (
 
 ### Use the checklists
 
-Before committing, run through the [pre-commit checklist](../10-engineering-checklists/README.md). Before submitting a PR, run through the PR checklist. Before approving a review, run through the code review checklist. These checklists take two minutes and prevent hours of post-merge cleanup.
+✅ Before committing, check your change against the rules in [01 Clean code](../01-clean-code/README.md) and [04 Java coding standards](../04-java-coding-standards/README.md). Before submitting a PR, check that tests meet [06 Testing standards](../06-testing-standards/README.md). 🏢 The PDF requires peer review for every iteration and a team lead review before the final merge (§13, p.32). Dedicated checklists are not yet written (folder `10-engineering-checklists` is empty).
 
 ### Treat review feedback as learning
 
