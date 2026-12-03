@@ -34,21 +34,21 @@ The PDF states that this edition "restates the AmaliTech Coding Standards (2022)
 
 | § | Chapter | Pages | Repository file |
 |---|---------|-------|-----------------|
-| 1 | Introduction | 4 | [s01-introduction.md](./s01-introduction.md) |
-| 2 | General Overview | 5 | [s02-general-overview.md](./s02-general-overview.md) |
-| 3 | Naming Conventions | 6-7 | [s03-naming-conventions.md](./s03-naming-conventions.md) |
-| 4 | Functions | 8-11 | [s04-functions.md](./s04-functions.md) |
-| 5 | Concurrency | 12-13 | [s05-concurrency.md](./s05-concurrency.md) |
-| 6 | Error Handling | 14-16 | [s06-error-handling.md](./s06-error-handling.md) |
-| 7 | Formatting | 17-20 | [s07-formatting.md](./s07-formatting.md) |
-| 8 | Objects and Data Structures | 21 | [s08-objects-and-data-structures.md](./s08-objects-and-data-structures.md) |
-| 9 | Test-Driven Development | 22-23 | [s09-test-driven-development.md](./s09-test-driven-development.md) |
-| 10 | Commenting | 24-25 | [s10-commenting.md](./s10-commenting.md) |
-| 11 | Source Code Structure | 26-27 | [s11-source-code-structure.md](./s11-source-code-structure.md) |
-| 12 | The SOLID Principles | 28-31 | [s12-solid.md](./s12-solid.md) |
-| 13 | Team Responsibility | 32 | [s13-team-responsibility.md](./s13-team-responsibility.md) |
-| 14 | Conclusion | 33 | [s14-conclusion.md](./s14-conclusion.md) |
-| | **Rule index** (every rule, page, and explanation) | | [rule-index.md](./rule-index.md) |
+| 1 | Introduction | 4 | [s01-introduction.md](./s01-introduction/README.md) |
+| 2 | General Overview | 5 | [s02-general-overview.md](./s02-general-overview/README.md) |
+| 3 | Naming Conventions | 6-7 | [s03-naming-conventions.md](./s03-naming-conventions/README.md) |
+| 4 | Functions | 8-11 | [s04-functions.md](./s04-functions/README.md) |
+| 5 | Concurrency | 12-13 | [s05-concurrency.md](./s05-concurrency/README.md) |
+| 6 | Error Handling | 14-16 | [s06-error-handling.md](./s06-error-handling/README.md) |
+| 7 | Formatting | 17-20 | [s07-formatting.md](./s07-formatting/README.md) |
+| 8 | Objects and Data Structures | 21 | [s08-objects-and-data-structures.md](./s08-objects-and-data-structures/README.md) |
+| 9 | Test-Driven Development | 22-23 | [s09-test-driven-development.md](./s09-test-driven-development/README.md) |
+| 10 | Commenting | 24-25 | [s10-commenting.md](./s10-commenting/README.md) |
+| 11 | Source Code Structure | 26-27 | [s11-source-code-structure.md](./s11-source-code-structure/README.md) |
+| 12 | The SOLID Principles | 28-31 | [s12-solid.md](./s12-solid/README.md) |
+| 13 | Team Responsibility | 32 | [s13-team-responsibility.md](./s13-team-responsibility/README.md) |
+| 14 | Conclusion | 33 | [s14-conclusion.md](./s14-conclusion/README.md) |
+| | **Rule index** (every rule, page, and explanation) | | [rule-index.md](./rule-index/README.md) |
 
 ## Sections marked "Changed in this edition"
 
@@ -74,4 +74,4 @@ The PDF's examples are reproduced as printed. Because the PDF omits imports and 
 
 ---
 
-Back: [10 Engineering checklists](../10-engineering-checklists/README.md) · Start: [§1 Introduction](./s01-introduction.md)
+Back: [10 Engineering checklists](../10-engineering-checklists/README.md) · Start: [§1 Introduction](./s01-introduction/README.md)

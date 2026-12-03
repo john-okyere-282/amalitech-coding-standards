@@ -23,9 +23,9 @@ The PDF does **not** define branch names, commit message formats, a branching st
 
 | Chapter | Label | What it covers |
 |---------|-------|----------------|
-| [Branch naming and commits](./branch-naming-commits.md) | ✅ industry | Branch names, Conventional Commits, atomic commits, what never to commit |
-| [Pull requests and code reviews](./pull-requests-code-reviews.md) | 🏢 §13 + ✅ industry | The official review roles, PR size and description, how to review and respond |
-| [Merge conflicts and branching strategies](./merge-conflicts-branching-strategies.md) | ✅ industry | Trunk-based, GitHub flow, GitFlow, merge vs rebase vs squash, resolving conflicts |
+| [Branch naming and commits](./branch-naming-commits/README.md) | ✅ industry | Branch names, Conventional Commits, atomic commits, what never to commit |
+| [Pull requests and code reviews](./pull-requests-code-reviews/README.md) | 🏢 §13 + ✅ industry | The official review roles, PR size and description, how to review and respond |
+| [Merge conflicts and branching strategies](./merge-conflicts-branching-strategies/README.md) | ✅ industry | Trunk-based, GitHub flow, GitFlow, merge vs rebase vs squash, resolving conflicts |
 
 ## The official workflow in one picture
 
@@ -57,7 +57,7 @@ Only the two review steps are official. The box shapes around them (feature bran
 | PR | Small, one purpose, description says what and why | ✅ industry |
 | Conflict | Merge or rebase the target branch into yours regularly | ✅ industry |
 
-Related checklists: [Before committing](../10-engineering-checklists/before-committing.md), [Before pull request](../10-engineering-checklists/before-pull-request.md), [Before merging](../10-engineering-checklists/before-merging.md), [Code review](../10-engineering-checklists/code-review.md).
+Related checklists: [Before committing](../10-engineering-checklists/before-committing/README.md), [Before pull request](../10-engineering-checklists/before-pull-request/README.md), [Before merging](../10-engineering-checklists/before-merging/README.md), [Code review](../10-engineering-checklists/code-review/README.md).
 
 ---
 

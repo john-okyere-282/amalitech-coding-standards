@@ -43,6 +43,14 @@ class FeeTest {
         assertEquals(10, fee.feeFor(1000, false));
     }
 }
+
+// Stub so this block compiles. Fee is the class shown above.
+class Fee {
+    long feeFor(long amount, boolean member) {
+        long fee = amount / 100;
+        return member ? fee / 2 : fee;
+    }
+}
 ```
 
 The first test alone covers every statement. Both are needed for branch coverage.
@@ -65,6 +73,14 @@ class FeeCoverageOnlyTest {
     void runsBothBranches() {
         fee.feeFor(1000, true);   // no assertion
         fee.feeFor(1000, false);  // no assertion
+    }
+}
+
+// Stub so this block compiles. Fee is the class shown above.
+class Fee {
+    long feeFor(long amount, boolean member) {
+        long fee = amount / 100;
+        return member ? fee / 2 : fee;
     }
 }
 ```
@@ -168,6 +184,22 @@ class ReminderFakeTest {
         assertEquals(List.of("ama", "kofi"), mailer.sentTo);
     }
 }
+
+// Stubs so this block compiles. These types are shown above.
+interface Mailer {
+    void send(String to, String body);
+}
+class RecordingMailer implements Mailer {
+    final java.util.List<String> sentTo = new java.util.ArrayList<>();
+    public void send(String to, String body) { sentTo.add(to); }
+}
+class Reminder {
+    private final Mailer mailer;
+    Reminder(Mailer mailer) { this.mailer = mailer; }
+    void remind(java.util.List<String> users) {
+        users.forEach(user -> mailer.send(user, "Reminder"));
+    }
+}
 ```
 
 ### Mockito (✅ widely used, not named in the PDF)
@@ -198,6 +230,18 @@ class ReminderMockTest {
 
         verify(mailer, never()).send(org.mockito.ArgumentMatchers.anyString(),
                 org.mockito.ArgumentMatchers.anyString());
+    }
+}
+
+// Stubs so this block compiles. These types are shown above.
+interface Mailer {
+    void send(String to, String body);
+}
+class Reminder {
+    private final Mailer mailer;
+    Reminder(Mailer mailer) { this.mailer = mailer; }
+    void remind(java.util.List<String> users) {
+        users.forEach(user -> mailer.send(user, "Reminder"));
     }
 }
 ```

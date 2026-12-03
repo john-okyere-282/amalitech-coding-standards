@@ -21,16 +21,16 @@ Where the bad code comes from the PDF, the case says so and uses the official se
 
 | # | Case | Bad code | Official rules | Main chapter |
 |---|------|----------|----------------|--------------|
-| 1 | [Flag arguments](./01-flag-arguments.md) | `createFile(name, boolean temporary)` | 🏢 §4.5 p.11, §4.2 p.9, §12.1 p.28 | [Functions](../01-clean-code/functions/README.md) |
-| 2 | [Swallowed exceptions](./02-swallowed-exceptions.md) | `catch (BookingException e) { /* ignore */ }` | 🏢 §6.1 p.14, §6.3 p.15 | [Exception handling](../04-java-coding-standards/exception-handling-logging/README.md) |
-| 3 | [Magic numbers](./03-magic-numbers.md) | `idleMillis > 1_800_000` | 🏢 §3.4 p.6 | [Naming](../01-clean-code/naming/README.md) |
-| 4 | [God class and SRP](./04-god-class-srp.md) | `OrderManager` that validates, prices, stores, notifies | 🏢 §12.1 p.28, §8 p.21 | [SRP](../02-solid-principles/srp/README.md) |
-| 5 | [If-else chain and OCP](./05-if-else-chain-ocp.md) | `if (type.equals("EXPRESS")) ... else if ...` | 🏢 §12.2 p.29 | [OCP](../02-solid-principles/ocp/README.md) |
-| 6 | [`new`-ing dependencies and DIP](./06-new-ing-dependencies-dip.md) | `private final X x = new X();` | 🏢 §12.5 p.31 | [DIP](../02-solid-principles/dip/README.md) |
+| 1 | [Flag arguments](./01-flag-arguments/README.md) | `createFile(name, boolean temporary)` | 🏢 §4.5 p.11, §4.2 p.9, §12.1 p.28 | [Functions](../01-clean-code/functions/README.md) |
+| 2 | [Swallowed exceptions](./02-swallowed-exceptions/README.md) | `catch (BookingException e) { /* ignore */ }` | 🏢 §6.1 p.14, §6.3 p.15 | [Exception handling](../04-java-coding-standards/exception-handling-logging/README.md) |
+| 3 | [Magic numbers](./03-magic-numbers/README.md) | `idleMillis > 1_800_000` | 🏢 §3.4 p.6 | [Naming](../01-clean-code/naming/README.md) |
+| 4 | [God class and SRP](./04-god-class-srp/README.md) | `OrderManager` that validates, prices, stores, notifies | 🏢 §12.1 p.28, §8 p.21 | [SRP](../02-solid-principles/srp/README.md) |
+| 5 | [If-else chain and OCP](./05-if-else-chain-ocp/README.md) | `if (type.equals("EXPRESS")) ... else if ...` | 🏢 §12.2 p.29 | [OCP](../02-solid-principles/ocp/README.md) |
+| 6 | [`new`-ing dependencies and DIP](./06-new-ing-dependencies-dip/README.md) | `private final X x = new X();` | 🏢 §12.5 p.31 | [DIP](../02-solid-principles/dip/README.md) |
 
 ## A review routine
 
-When you review a PR, work through the categories in this order. The same order is in the [code review checklist](../10-engineering-checklists/code-review.md).
+When you review a PR, work through the categories in this order. The same order is in the [code review checklist](../10-engineering-checklists/code-review/README.md).
 
 1. **Purpose.** What does the ticket ask? Does the diff do it, and only that?
 2. **Design.** Single responsibility? Dependencies injected? Extension without edits?
@@ -43,24 +43,24 @@ When you review a PR, work through the categories in this order. The same order 
 
 | You see | Likely case | Rule |
 |---------|-------------|------|
-| A `boolean` parameter that switches branches | [1](./01-flag-arguments.md) | 🏢 §4.5, p.11 |
-| `catch` with empty body, or only a log call | [2](./02-swallowed-exceptions.md) | 🏢 §6.1, p.14 |
-| `throw new RuntimeException("Error")` | [2](./02-swallowed-exceptions.md) | 🏢 §6.3, p.15 |
-| A literal such as `86400`, `0.15`, `1800000` | [3](./03-magic-numbers.md) | 🏢 §3.4, p.6 |
-| A class named `...Manager` with 400 lines | [4](./04-god-class-srp.md) | 🏢 §12.1, §3.5 |
-| `if (...) else if (...) else if (...)` on a type | [5](./05-if-else-chain-ocp.md) | 🏢 §12.2, p.29 |
-| `new SomeService()` inside business code | [6](./06-new-ing-dependencies-dip.md) | 🏢 §12.5, p.31 |
+| A `boolean` parameter that switches branches | [1](./01-flag-arguments/README.md) | 🏢 §4.5, p.11 |
+| `catch` with empty body, or only a log call | [2](./02-swallowed-exceptions/README.md) | 🏢 §6.1, p.14 |
+| `throw new RuntimeException("Error")` | [2](./02-swallowed-exceptions/README.md) | 🏢 §6.3, p.15 |
+| A literal such as `86400`, `0.15`, `1800000` | [3](./03-magic-numbers/README.md) | 🏢 §3.4, p.6 |
+| A class named `...Manager` with 400 lines | [4](./04-god-class-srp/README.md) | 🏢 §12.1, §3.5 |
+| `if (...) else if (...) else if (...)` on a type | [5](./05-if-else-chain-ocp/README.md) | 🏢 §12.2, p.29 |
+| `new SomeService()` inside business code | [6](./06-new-ing-dependencies-dip/README.md) | 🏢 §12.5, p.31 |
 
 Other smells from the PDF that are worth practising on your own code (no separate case file):
 
 | Smell | Rule | Where to read |
 |-------|------|---------------|
-| Method over 20 lines, several things | 🏢 §4.1-4.2, pp.8-9 | [s04](../11-official-amalitech-reference/s04-functions.md) |
-| Hidden side effect in a "check" method | 🏢 §4.4, p.10 | [s04](../11-official-amalitech-reference/s04-functions.md) |
-| `new Thread(...)` | 🏢 §5.1, p.12 | [s05](../11-official-amalitech-reference/s05-concurrency.md) |
-| Unsynchronised `count++` on shared state | 🏢 §5.3, p.13 | [s05](../11-official-amalitech-reference/s05-concurrency.md) |
-| Commented-out code, journal comments | 🏢 §10.2, p.24 | [s10](../11-official-amalitech-reference/s10-commenting.md) |
-| `import java.util.*;` | 🏢 §11.1, p.26 | [s11](../11-official-amalitech-reference/s11-source-code-structure.md) |
+| Method over 20 lines, several things | 🏢 §4.1-4.2, pp.8-9 | [s04](../11-official-amalitech-reference/s04-functions/README.md) |
+| Hidden side effect in a "check" method | 🏢 §4.4, p.10 | [s04](../11-official-amalitech-reference/s04-functions/README.md) |
+| `new Thread(...)` | 🏢 §5.1, p.12 | [s05](../11-official-amalitech-reference/s05-concurrency/README.md) |
+| Unsynchronised `count++` on shared state | 🏢 §5.3, p.13 | [s05](../11-official-amalitech-reference/s05-concurrency/README.md) |
+| Commented-out code, journal comments | 🏢 §10.2, p.24 | [s10](../11-official-amalitech-reference/s10-commenting/README.md) |
+| `import java.util.*;` | 🏢 §11.1, p.26 | [s11](../11-official-amalitech-reference/s11-source-code-structure/README.md) |
 | Subclass that breaks the parent's contract | 🏢 §12.3, p.29 | [LSP](../02-solid-principles/lsp/README.md) |
 | Interface with methods some classes cannot implement | 🏢 §12.4, p.30 | [ISP](../02-solid-principles/isp/README.md) |
 

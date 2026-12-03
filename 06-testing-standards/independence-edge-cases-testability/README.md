@@ -139,6 +139,14 @@ class MembershipTest {
         assertFalse(new Membership(clockOn("2030-02-01T00:00:00Z"), END).isActive());
     }
 }
+
+// Stub so this block compiles. Membership is the class shown above.
+class Membership {
+    private final Clock clock;
+    private final LocalDate endDate;
+    Membership(Clock clock, LocalDate endDate) { this.clock = clock; this.endDate = endDate; }
+    boolean isActive() { return !LocalDate.now(clock).isAfter(endDate); }
+}
 ```
 
 The two tests above also show **boundary testing** (see next section).
@@ -217,6 +225,16 @@ class GradeTest {
         assertThrows(IllegalArgumentException.class, () -> grade.letterFor(101));
     }
 }
+
+// Stub so this block compiles. Grade is the class shown above.
+class Grade {
+    String letterFor(int score) {
+        if (score < 0 || score > 100) {
+            throw new IllegalArgumentException("Score must be 0..100: " + score);
+        }
+        return score >= 70 ? "A" : score >= 50 ? "B" : "F";
+    }
+}
 ```
 
 Six boundary tests, each with one concept (🏢 §9, p.22), and together they cover every branch (🏢 §9, p.22).
@@ -238,6 +256,16 @@ class GradeParameterizedTest {
     @CsvSource({"100,A", "70,A", "69,B", "50,B", "49,F", "0,F"})
     void mapsScoreToLetter(int score, String expectedLetter) {
         assertEquals(expectedLetter, grade.letterFor(score));
+    }
+}
+
+// Stub so this block compiles. Grade is the class shown above.
+class Grade {
+    String letterFor(int score) {
+        if (score < 0 || score > 100) {
+            throw new IllegalArgumentException("Score must be 0..100: " + score);
+        }
+        return score >= 70 ? "A" : score >= 50 ? "B" : "F";
     }
 }
 ```

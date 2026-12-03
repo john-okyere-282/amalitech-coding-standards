@@ -120,6 +120,9 @@ interface BookingRepository {
     Optional<Booking> findById(String id);
     void save(Booking booking);
 }
+
+// Stub so this block compiles. The full Booking aggregate is shown above.
+final class Booking {}
 ```
 
 ✅ The interface lives with the domain; the JPA, JDBC or in-memory implementation lives in infrastructure. 🏢 This is DIP (§12.5, p.31).

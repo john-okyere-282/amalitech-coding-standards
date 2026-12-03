@@ -10,14 +10,14 @@ The PDF has no checklists of its own. These were written for this repository by 
 
 | When | Checklist | Focus |
 |------|-----------|-------|
-| Before you start | [Before writing code](./before-writing-code.md) | Understand, design, plan tests, prepare branch |
-| While you code | [During development](./during-development.md) | Names, methods, errors, formatting, comments, SOLID |
-| Each commit | [Before committing](./before-committing.md) | Read the diff, no commented-out code, tools, message |
-| Opening a PR | [Before pull request](./before-pull-request.md) | Branch, tests, description, request reviewers |
-| Final merge | [Before merging](./before-merging.md) | Peer review done, team lead review done, CI green |
-| Releasing | [Before deployment](./before-deployment.md) | Config, secrets, migrations, rollback, verification |
-| Reviewing | [Code review](./code-review.md) | The standard, section by section |
-| New service or major release | [Production readiness](./production-readiness.md) | Security, reliability, observability, operations |
+| Before you start | [Before writing code](./before-writing-code/README.md) | Understand, design, plan tests, prepare branch |
+| While you code | [During development](./during-development/README.md) | Names, methods, errors, formatting, comments, SOLID |
+| Each commit | [Before committing](./before-committing/README.md) | Read the diff, no commented-out code, tools, message |
+| Opening a PR | [Before pull request](./before-pull-request/README.md) | Branch, tests, description, request reviewers |
+| Final merge | [Before merging](./before-merging/README.md) | Peer review done, team lead review done, CI green |
+| Releasing | [Before deployment](./before-deployment/README.md) | Config, secrets, migrations, rollback, verification |
+| Reviewing | [Code review](./code-review/README.md) | The standard, section by section |
+| New service or major release | [Production readiness](./production-readiness/README.md) | Security, reliability, observability, operations |
 
 ## The official rules most often ticked
 
@@ -35,7 +35,7 @@ The PDF has no checklists of its own. These were written for this repository by 
 | No magic numbers | Development, review | 🏢 §3.4, p.6 |
 | SOLID | Design, review | 🏢 §12, pp.28-31 |
 
-Every official rule and its page is listed in the [rule index](../11-official-amalitech-reference/rule-index.md).
+Every official rule and its page is listed in the [rule index](../11-official-amalitech-reference/rule-index/README.md).
 
 ## How to use them
 

@@ -94,6 +94,11 @@ class DateShifterTest {
                 DateShifter.addDays(LocalDate.of(2015, 2, 1), 28));
     }
 }
+
+// Stub so this block compiles. DateShifter is the class shown above.
+class DateShifter {
+    static LocalDate addDays(LocalDate date, int days) { return date.plusDays(days); }
+}
 ```
 
 The `DateShifter` class is not shown in the PDF; the version above is ✅ our minimal implementation so the tests compile. The bad version put all three assertions in one `handlesDateBoundaries` test, which breaks "single concept per test".

@@ -22,9 +22,9 @@ The PDF has **no security chapter and no reliability chapter**. All guidance in 
 
 | Chapter | Label | Contents |
 |---------|-------|----------|
-| [Input validation and SQL injection](./input-validation-sql-injection.md) | ✅ industry | Validate at the boundary, `PreparedStatement`, allowlists, path traversal, XSS |
-| [Passwords, secrets, logging](./passwords-secrets-logging.md) | ✅ industry (links to 🏢 §4.4, §6.1) | Password hashing, secrets handling, what never to log |
-| [Errors, dependencies, reliability, performance](./errors-dependencies-reliability-performance.md) | 🏢 §5, §6 + ✅ industry | Safe error responses, dependency hygiene, timeouts, retries, profiling |
+| [Input validation and SQL injection](./input-validation-sql-injection/README.md) | ✅ industry | Validate at the boundary, `PreparedStatement`, allowlists, path traversal, XSS |
+| [Passwords, secrets, logging](./passwords-secrets-logging/README.md) | ✅ industry (links to 🏢 §4.4, §6.1) | Password hashing, secrets handling, what never to log |
+| [Errors, dependencies, reliability, performance](./errors-dependencies-reliability-performance/README.md) | 🏢 §5, §6 + ✅ industry | Safe error responses, dependency hygiene, timeouts, retries, profiling |
 
 ## The short version
 
@@ -42,7 +42,7 @@ Complete Java snippets in this section are written to compile with `javac --rele
 
 ## Security review prompts
 
-Use these in a [code review](../10-engineering-checklists/code-review.md) and before [production](../10-engineering-checklists/production-readiness.md):
+Use these in a [code review](../10-engineering-checklists/code-review/README.md) and before [production](../10-engineering-checklists/production-readiness/README.md):
 
 - Where does this input come from, and who can control it?
 - Is every SQL statement parameterised?

@@ -13,7 +13,7 @@ This repository explains and extends the official PDF, [AmaliTech Coding Standar
 
 The official PDF **has been found and analysed**. Its status is **draft for sign-off** (2026 edition, prepared October 2026; p.1). It restates the 2022 standard for Java. Rules, section numbers and order are unchanged from 2022, so "§4.5" means the same rule in both editions (p.3). Points marked "Changed in this edition" (§5, §6.1, §9, §11.1) need sign-off by the standard's owner (p.3).
 
-Every rule from the PDF is reproduced, with page numbers, in [11 Official Amalitech reference](./11-official-amalitech-reference/README.md). The [rule index](./11-official-amalitech-reference/rule-index.md) maps each rule to the page that explains it.
+Every rule from the PDF is reproduced, with page numbers, in [11 Official Amalitech reference](./11-official-amalitech-reference/README.md). The [rule index](./11-official-amalitech-reference/rule-index/README.md) maps each rule to the page that explains it.
 
 ### Legend
 
@@ -35,11 +35,11 @@ Where the two differ, the official rule takes precedence for Amalitech engineers
 | [04](./04-java-coding-standards/README.md) | Java coding standards | [Naming](./04-java-coding-standards/naming/README.md), [formatting](./04-java-coding-standards/formatting-braces-indentation/README.md), [imports and packages](./04-java-coding-standards/imports-packages/README.md), [access modifiers](./04-java-coding-standards/access-modifiers/README.md), [exceptions and logging](./04-java-coding-standards/exception-handling-logging/README.md), [collections, streams, generics](./04-java-coding-standards/collections-streams-generics/README.md), [null handling and immutability](./04-java-coding-standards/null-handling-immutability/README.md), [method design](./04-java-coding-standards/method-design/README.md), concurrency summary | §3-§7, §11 |
 | [05](./05-software-architecture/README.md) | Software architecture | [Layered, MVC, CSR](./05-software-architecture/layered-mvc-csr/README.md), [clean and hexagonal](./05-software-architecture/clean-hexagonal/README.md), [DDD fundamentals](./05-software-architecture/ddd-fundamentals/README.md), [dependency injection](./05-software-architecture/dependency-injection/README.md), [composition and boundaries](./05-software-architecture/composition-boundaries/README.md) | §12.5 (DIP), §2.2 |
 | [06](./06-testing-standards/README.md) | Testing standards | [Naming and AAA](./06-testing-standards/naming-aaa/README.md), [unit and integration](./06-testing-standards/unit-integration/README.md), [coverage and mocking](./06-testing-standards/coverage-mocking/README.md), [independence, edge cases, testability](./06-testing-standards/independence-edge-cases-testability/README.md) | §9 |
-| [07](./07-git-and-collaboration/README.md) | Git and collaboration | [Branch naming and commits](./07-git-and-collaboration/branch-naming-commits.md), [pull requests and code reviews](./07-git-and-collaboration/pull-requests-code-reviews.md), [merge conflicts and branching strategies](./07-git-and-collaboration/merge-conflicts-branching-strategies.md). Only the review roles are official | §13 (✅ for the rest) |
-| [08](./08-security-and-reliability/README.md) | Security and reliability | [Input validation and SQL injection](./08-security-and-reliability/input-validation-sql-injection.md), [passwords, secrets, logging](./08-security-and-reliability/passwords-secrets-logging.md), [errors, dependencies, reliability, performance](./08-security-and-reliability/errors-dependencies-reliability-performance.md). Industry practice, linked to official §5 and §6 | §5, §6 (✅ for the rest) |
-| [09](./09-practical-code-reviews/README.md) | Practical code reviews | Six worked cases: [flag arguments](./09-practical-code-reviews/01-flag-arguments.md), [swallowed exceptions](./09-practical-code-reviews/02-swallowed-exceptions.md), [magic numbers](./09-practical-code-reviews/03-magic-numbers.md), [God class](./09-practical-code-reviews/04-god-class-srp.md), [if-else chain](./09-practical-code-reviews/05-if-else-chain-ocp.md), [`new`-ing dependencies](./09-practical-code-reviews/06-new-ing-dependencies-dip.md) | §3.4, §4.5, §6, §12 |
-| [10](./10-engineering-checklists/README.md) | Engineering checklists | [Before writing code](./10-engineering-checklists/before-writing-code.md), [during development](./10-engineering-checklists/during-development.md), [before committing](./10-engineering-checklists/before-committing.md), [before pull request](./10-engineering-checklists/before-pull-request.md), [before merging](./10-engineering-checklists/before-merging.md), [before deployment](./10-engineering-checklists/before-deployment.md), [code review](./10-engineering-checklists/code-review.md), [production readiness](./10-engineering-checklists/production-readiness.md) | All sections |
-| [11](./11-official-amalitech-reference/README.md) | Official Amalitech reference | The PDF chapter by chapter ([§1](./11-official-amalitech-reference/s01-introduction.md) to [§14](./11-official-amalitech-reference/s14-conclusion.md)), plus the [rule index](./11-official-amalitech-reference/rule-index.md) | The whole PDF |
+| [07](./07-git-and-collaboration/README.md) | Git and collaboration | [Branch naming and commits](./07-git-and-collaboration/branch-naming-commits/README.md), [pull requests and code reviews](./07-git-and-collaboration/pull-requests-code-reviews/README.md), [merge conflicts and branching strategies](./07-git-and-collaboration/merge-conflicts-branching-strategies/README.md). Only the review roles are official | §13 (✅ for the rest) |
+| [08](./08-security-and-reliability/README.md) | Security and reliability | [Input validation and SQL injection](./08-security-and-reliability/input-validation-sql-injection/README.md), [passwords, secrets, logging](./08-security-and-reliability/passwords-secrets-logging/README.md), [errors, dependencies, reliability, performance](./08-security-and-reliability/errors-dependencies-reliability-performance/README.md). Industry practice, linked to official §5 and §6 | §5, §6 (✅ for the rest) |
+| [09](./09-practical-code-reviews/README.md) | Practical code reviews | Six worked cases: [flag arguments](./09-practical-code-reviews/01-flag-arguments/README.md), [swallowed exceptions](./09-practical-code-reviews/02-swallowed-exceptions/README.md), [magic numbers](./09-practical-code-reviews/03-magic-numbers/README.md), [God class](./09-practical-code-reviews/04-god-class-srp/README.md), [if-else chain](./09-practical-code-reviews/05-if-else-chain-ocp/README.md), [`new`-ing dependencies](./09-practical-code-reviews/06-new-ing-dependencies-dip/README.md) | §3.4, §4.5, §6, §12 |
+| [10](./10-engineering-checklists/README.md) | Engineering checklists | [Before writing code](./10-engineering-checklists/before-writing-code/README.md), [during development](./10-engineering-checklists/during-development/README.md), [before committing](./10-engineering-checklists/before-committing/README.md), [before pull request](./10-engineering-checklists/before-pull-request/README.md), [before merging](./10-engineering-checklists/before-merging/README.md), [before deployment](./10-engineering-checklists/before-deployment/README.md), [code review](./10-engineering-checklists/code-review/README.md), [production readiness](./10-engineering-checklists/production-readiness/README.md) | All sections |
+| [11](./11-official-amalitech-reference/README.md) | Official Amalitech reference | The PDF chapter by chapter ([§1](./11-official-amalitech-reference/s01-introduction/README.md) to [§14](./11-official-amalitech-reference/s14-conclusion/README.md)), plus the [rule index](./11-official-amalitech-reference/rule-index/README.md) | The whole PDF |
 
 ## Learning roadmap
 
@@ -74,9 +74,9 @@ Copy this into your notes or tick it in your own fork.
 - [ ] Completed [07 Git and collaboration](./07-git-and-collaboration/README.md)
 - [ ] Completed [08 Security and reliability](./08-security-and-reliability/README.md)
 - [ ] Reviewed all six cases in [09 Practical code reviews](./09-practical-code-reviews/README.md) and wrote my own review comments
-- [ ] Used the [before-committing](./10-engineering-checklists/before-committing.md) and [before-pull-request](./10-engineering-checklists/before-pull-request.md) checklists on a real change
-- [ ] Reviewed a teammate's pull request with the [code review checklist](./10-engineering-checklists/code-review.md)
-- [ ] Can find any rule in the [rule index](./11-official-amalitech-reference/rule-index.md)
+- [ ] Used the [before-committing](./10-engineering-checklists/before-committing/README.md) and [before-pull-request](./10-engineering-checklists/before-pull-request/README.md) checklists on a real change
+- [ ] Reviewed a teammate's pull request with the [code review checklist](./10-engineering-checklists/code-review/README.md)
+- [ ] Can find any rule in the [rule index](./11-official-amalitech-reference/rule-index/README.md)
 - [ ] Can name the four "Changed in this edition" areas (§5, §6.1, §9, §11.1) and what changed
 
 ## How to use this repository
@@ -84,9 +84,9 @@ Copy this into your notes or tick it in your own fork.
 | If you want to... | Go to |
 |-------------------|-------|
 | Check what the standard actually says | [11 Official reference](./11-official-amalitech-reference/README.md) |
-| Find which page covers a rule | [Rule index](./11-official-amalitech-reference/rule-index.md) |
-| Review a pull request | [Code review checklist](./10-engineering-checklists/code-review.md) |
-| Prepare a commit or PR | [Before committing](./10-engineering-checklists/before-committing.md), [Before pull request](./10-engineering-checklists/before-pull-request.md) |
+| Find which page covers a rule | [Rule index](./11-official-amalitech-reference/rule-index/README.md) |
+| Review a pull request | [Code review checklist](./10-engineering-checklists/code-review/README.md) |
+| Prepare a commit or PR | [Before committing](./10-engineering-checklists/before-committing/README.md), [Before pull request](./10-engineering-checklists/before-pull-request/README.md) |
 | Learn from bad code | [09 Practical code reviews](./09-practical-code-reviews/README.md) |
 | Onboard a new teammate | Follow the roadmap above, in order |
 

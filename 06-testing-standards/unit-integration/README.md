@@ -43,6 +43,11 @@ class DiscountTest {
         assertEquals(0, discount.percentFor(59));
     }
 }
+
+// Stub so this block compiles. Discount is the class shown above.
+class Discount {
+    int percentFor(int age) { return age >= 60 ? 20 : 0; }
+}
 ```
 
 This pair covers both branches of the conditional (🏢 statement and branch coverage, §9, p.22) and each assertion would fail if the logic were wrong (🏢 meaningful assertions, §9, p.22).
@@ -112,6 +117,26 @@ class CatalogIntegrationTest {
 
         assertTrue(service.register("pen"));
         assertFalse(service.register("pen"));
+    }
+}
+
+// Stubs so this block compiles. These types are shown above.
+interface ProductRepository {
+    void save(String name);
+    java.util.Optional<String> find(String name);
+}
+class InMemoryProductRepository implements ProductRepository {
+    private final java.util.List<String> names = new java.util.ArrayList<>();
+    public void save(String name) { names.add(name); }
+    public java.util.Optional<String> find(String name) { return names.stream().filter(name::equals).findFirst(); }
+}
+class CatalogService {
+    private final ProductRepository repository;
+    CatalogService(ProductRepository repository) { this.repository = repository; }
+    boolean register(String name) {
+        if (repository.find(name).isPresent()) { return false; }
+        repository.save(name);
+        return true;
     }
 }
 ```
